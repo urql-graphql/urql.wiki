@@ -12,7 +12,7 @@ A HOC alternative implementation to the [Connect](Connect) component.
 ### Example
 
 ```jsx
-import { ConnectHOC } from 'urql';
+import { ConnectHOC, createMutation, createQuery } from 'urql';
 import { TodosList } from './components';
 
 // ...

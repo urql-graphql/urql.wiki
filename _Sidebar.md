@@ -1,3 +1,7 @@
+#### Documentation
+
+ * [Adding your own exchange](Exchanges) 
+
 #### Components
 
  * [Provider](Provider)

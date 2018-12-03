@@ -8,6 +8,7 @@
 
  * [createMutation](createMutation)
  * [createQuery](createQuery)
+ * [createClient](createClient)
 
 #### Types
 

@@ -1,4 +1,4 @@
-**Components**
+Components
 
-[Provider](/Provider)
+ * [Provider](/Provider)
 

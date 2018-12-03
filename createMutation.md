@@ -27,5 +27,5 @@ const mutationArgs = {
   text: "This is a todo!",
 };
 
-const query = createMutation(queryString);
+const mutation = createMutation(mutationString, mutationArgs);
 ```

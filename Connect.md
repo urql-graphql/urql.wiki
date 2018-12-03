@@ -6,8 +6,8 @@ Connect is a ReactJS component that is used to execute queries and mutations and
 
 | Name          | Type      | Default | Description                                              |
 | ------------- | --------- | ------- | -------------------------------------------------------- |
-| query        | Query? | undefined | The query you want connected to your component              |
-| mutations     | Object { [string]: Mutation }? | undefined | The mutation/mutations you want connected to your component |
+| query        | [Query](../Query)? | undefined | The query you want connected to your component              |
+| mutations     | Object { [string]: [Mutation](../Mutation) }? | undefined | The mutation/mutations you want connected to your component |
 | children | ([ChildArgs\<T\>](../ChildArgs)) => ReactNode | undefined | A child function to accept the connected state and render elements 
 
 ### Example

@@ -6,22 +6,26 @@ Create a [Mutation](Mutation) from a mutation query.
 
 | Name          | Type      | Description                                              |
 | ------------- | --------- | -------------------------------------------------------- |
-| query         | string    | A GraphQL query string.     |
-| variables     | object?   | A collection of GraphQL query variables. |
+| query         | string    | A GraphQL mutation query string.     |
+| variables     | object?   | A collection of GraphQL mutation variables. |
 
 ### Example
 
 ```jsx
-import { createQuery } from 'urql';
+import { createMutation } from 'urql';
 
-const queryString = `
-query {
-  todos {
+const mutationString = `
+mutation($text: String!) {
+  addTodo(text: $text) {
     id
     text
   }
 }
 `
 
-const query = createQuery(queryString);
+const mutationArgs = {
+  text: "This is a todo!",
+};
+
+const query = createMutation(queryString);
 ```

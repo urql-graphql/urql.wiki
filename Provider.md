@@ -1,6 +1,6 @@
 ### About
 
-You want to use the _Provider_ component at the root of your project for configuring your _urql_ client. 
+You want to use the _Provider_ component at the root of your project. This will configure your _urql_ client for use throughout the application. 
 
 ### Props
 

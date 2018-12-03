@@ -1,6 +1,6 @@
 ### About
 
-A HOC alternative implementation to the [Connect](../Connect) component.
+A HOC alternative implementation to the [Connect](Connect) component.
 
 ### Props
 

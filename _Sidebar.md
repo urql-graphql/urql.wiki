@@ -2,6 +2,7 @@
 
  * [Provider](Provider)
  * [Connect](Connect)
+ * [ConnectHOC](ConnectHOC)
 
 #### Utilities
 

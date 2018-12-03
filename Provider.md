@@ -4,9 +4,9 @@ You want to use the _Provider_ component at the root of your project. This will 
 
 ### Props
 
-| Name          | Type      | Description                                              |
-| ------------- | --------- | -------------------------------------------------------- |
-| client        | `Client`  | The _urql_ client for use throughout the app             |
+| Name          | Type      | Default | Description                                              |
+| ------------- | --------- | ------- | -------------------------------------------------------- |
+| client        | `Client`  | undefined | The _urql_ client for use throughout the app             |
 
 ### Example
 

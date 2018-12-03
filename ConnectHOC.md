@@ -13,7 +13,7 @@ A HOC alternative implementation to the [Connect](Connect) component.
 
 ```jsx
 import { ConnectHOC, createMutation, createQuery } from 'urql';
-import { TodosList } from './components';
+import { TodoList } from './components';
 
 // ...
 const connectArgs = {
@@ -24,5 +24,5 @@ const connectArgs = {
 };
 
 // ...
-return ConnectHOC(connectArgs)(TodosList)
+return ConnectHOC(connectArgs)(TodoList)
 ```
